@@ -1,0 +1,21 @@
+/* Full-screen iPhone app layout. */
+html,body { margin:0; width:100%; height:100%; height:100dvh; overflow:hidden; background:var(--bg); }
+.device.device-installed { width:100%; height:100%; height:100dvh; min-height:0; max-height:none; margin:0; border:0; border-radius:0; box-shadow:none; padding:env(safe-area-inset-top) 0 0; background:var(--bg); }
+.device.device-installed .app { height:auto; flex:1; min-height:0; }
+.device.device-installed #overlay-root { top:0; bottom:0; }
+.device.device-installed .home-tabbar,.device.device-installed .collection-tabbar,.device.device-installed .tabbar { padding-bottom:max(10px,env(safe-area-inset-bottom)); min-height:calc(68px + env(safe-area-inset-bottom)); }
+.device.device-installed .bottom-actions { padding-bottom:max(17px,env(safe-area-inset-bottom)); }
+.device.device-installed .bottom-sheet { padding-bottom:max(27px,env(safe-area-inset-bottom)); }
+.device.device-installed .viewer-controls { padding-bottom:max(22px,env(safe-area-inset-bottom)); }
+.device.device-installed .viewer .subheader { padding-top:env(safe-area-inset-top); min-height:calc(54px + env(safe-area-inset-top)); }
+.device.device-installed.study-fullscreen { padding-top:0; }
+.device.device-installed.study-fullscreen .study-photo-overlay { padding-top:calc(env(safe-area-inset-top) + 12px); }
+.device.device-installed.study-fullscreen .fullscreen-study .swipe-front .word-strip { padding-bottom:calc(env(safe-area-inset-bottom) + 24px); }
+.device.device-installed.study-fullscreen .card-explanation .meaning-body { padding-bottom:calc(env(safe-area-inset-bottom) + 24px); }
+.device.device-installed .fullscreen-study .photo-frame .expand-button { top:calc(env(safe-area-inset-top) + 113px); }
+.device.device-installed .fullscreen-study .swipe-revealed .word-strip { top:calc(env(safe-area-inset-top) + 113px); }
+.device.device-installed .fullscreen-study .swipe-photo-card .drag-label { top:calc(env(safe-area-inset-top) + 169px); }
+.device.device-installed .toast { bottom:calc(env(safe-area-inset-bottom) + 84px); }
+/* The original photo fills the background when a wide sign needs a smaller foreground. */
+.device.device-installed .fullscreen-study .photo-frame[data-photo-fit="real-study"]:before { display:block; }
+.device.device-installed .daily-card-body:before { content:""; position:absolute; inset:-18px; background-image:var(--sign-photo); background-size:cover; background-position:center; filter:blur(17px) brightness(.7); }
